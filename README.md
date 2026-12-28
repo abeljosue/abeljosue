@@ -1,61 +1,56 @@
 <div align="center">
-  <!-- Banner animado estilo Terminal (Parpadeo) -->
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=000000&text=Abel_Josue.exe&fontColor=00FF00&fontSize=50&desc=Desarrollador%20Full-Stack%20%7C%20Ingeniería%20de%20Software&descSize=16&descAlignY=75&fontAlignY=40&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=000000&text=Abel_Josue.exe&fontColor=00FF00&fontSize=50&desc=Desarrollador%20Full-Stack%20%7C%20Estudiante%20SENATI&descSize=16&descAlignY=75&fontAlignY=40&animation=twinkling" width="100%" alt="Abel Josué, desarrollador full-stack y estudiante de SENATI" />
 </div>
 
 <div align="center">
-  <!-- Efecto máquina de escribir limpio -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF00&center=true&vCenter=true&width=600&height=50&lines=Iniciando+Sistemas...;Cargando+Stack:+Python,+Node,+NestJS;Desplegando+Flutter+y+React...;Access+Granted." />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF00&center=true&vCenter=true&width=600&height=50&lines=Iniciando+Sistemas...;Stack:+React,+Next.js,+NestJS;Aprendiendo+PHP+y+Laravel;Access+Granted." alt="React, Next.js y NestJS; aprendiendo PHP y Laravel" />
 </div>
 
----
+## 💻 Sobre Mí
 
-### 💻 Sobre Mí
+Soy estudiante de SENATI y desarrollador de software. He contribuido a productos web en equipo y también desarrollo proyectos propios. Me interesa construir interfaces claras y conectar sus flujos con APIs y datos.
 
-Soy un desarrollador de software (Estudiante de SENATI) con sólida experiencia en entornos empresariales. Me especializo en construir arquitecturas robustas y experiencias de usuario dinámicas, adaptándome rápidamente a diferentes stacks.
+- ⚡ **Backend:** APIs y flujos de negocio con Node.js, NestJS, Python y Flask.
+- 📱 **Frontend y móvil:** Interfaces con React y Next.js; proyectos con Dart y Flutter.
+- 🚀 **Enfoque:** Código claro, interfaces utilizables y documentación que ayude a mantener lo construido.
 
-*   ⚡ **Backend:** Escalabilidad y APIs con NestJS, Node.js y Python.
-*   📱 **Mobile & Frontend:** Desarrollo multiplataforma con Dart/Flutter y React.
-*   🚀 **Filosofía:** Clean Code, arquitecturas limpias y automatización.
+**[Ver mi portafolio](https://abeljosue.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/abel-huanca-08037a37b/)** · **[Explorar repositorios](https://github.com/abeljosue?tab=repositories)**
 
----
+## Proyectos seleccionados
 
-### ⚙️ Stack Tecnológico
+| Proyecto | Mi participación y evidencia |
+| --- | --- |
+| **[EPIK](https://abeljosue.github.io/projects/epik.html)** | Contribuí a flujos de entradas y herramientas de administración en una plataforma de eventos. Trabajo en equipo con React y Flask; código privado. [Ver caso de estudio](https://abeljosue.github.io/projects/epik.html) · [Ver producto](https://epik-project.com/). |
+| **[Aralia Ediciones](https://abeljosue.github.io/projects/aralia.html)** | Desarrollé funciones del catálogo editorial, la biblioteca de intranet y el panel de administración. Next.js y NestJS; código privado. [Ver caso de estudio](https://abeljosue.github.io/projects/aralia.html) · [Ver producto](https://araliaediciones.com.pe/). |
+| **[Codecta](https://abeljosue.github.io/projects/codecta.html)** | Contribuí al frontend de una tienda web: carrito, cuenta de usuario y diseño adaptable. Next.js y React; trabajo en equipo y código privado. [Ver caso de estudio](https://abeljosue.github.io/projects/codecta.html). |
+| **[Nova Salud](https://abeljosue.github.io/projects/nova-salud.html)** | Aplicación de inventario y ventas con React, Express y MongoDB. [Ver caso de estudio](https://abeljosue.github.io/projects/nova-salud.html) · [Ver código](https://github.com/abeljosue/Entregable_fullstack). |
+
+## ⚙️ Stack Tecnológico
+
+**Lenguajes y desarrollo web y móvil**
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,java,dart,ts,js,nodejs,nestjs,react,flutter&perline=9&theme=dark" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,java,dart,ts,js,nodejs,nestjs,nextjs,react,flutter&perline=10&theme=dark" alt="Python, Java, Dart, TypeScript, JavaScript, Node.js, NestJS, Next.js, React y Flutter" />
 </p>
+
+**Datos y herramientas**
+
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,docker,linux,bash,postman,figma&perline=9&theme=dark" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,docker,linux,bash,postman,figma&perline=9&theme=dark" alt="MySQL, MongoDB, Git, GitHub, Docker, Linux, Bash, Postman y Figma" />
 </p>
 
----
+**Actualmente aprendiendo PHP y Laravel**
 
-### 🏢 Historial de Proyectos Empresariales
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel&perline=2&theme=dark" alt="PHP y Laravel, tecnologías en aprendizaje" />
+</p>
 
-A lo largo de mi carrera, he colaborado en la construcción de múltiples sistemas empresariales:
-
-1.  **Garrison:** Desarrollo del ecosistema Frontend y backend para la gestión avanzada de recursos.
-2.  **Proyecto EPIK:** Plataforma corporativa de eventos. Implementación de UI/UX avanzada, animaciones complejas y pasarelas de backend.
-3.  **Proyecto Imporisel:** Arquitectura Full-Stack para el sistema de importaciones y clientes.
-4.  **Miskipop & Marketing Lima:** Soluciones integrales de software y mantenimiento.
-
----
-
-### 🏙️ Mi Actividad
+## 🏙️ Mi Actividad
 
 <div align="center">
-  <!-- Gráfico 3D en versión Night (Oscuro) y Verde Matrix -->
-  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D GitHub Stats Hacker" width="100%" />
+  <img src="./profile-3d-contrib/profile-night-green.svg" alt="Gráfico de contribuciones de GitHub" width="100%" />
 </div>
 
----
-
 <div align="center">
-  <!-- Estadísticas corregidas con tu usuario abeljosue -->
-  <img src="https://github-readme-stats.vercel.app/api?username=abeljosue&show_icons=true&theme=tokyonight&hide_border=true&title_color=00ff00&icon_color=00ff00" />
+  <img src="https://github-readme-stats.vercel.app/api?username=abeljosue&show_icons=true&theme=tokyonight&hide_border=true&title_color=00ff00&icon_color=00ff00" alt="Estadísticas públicas del perfil abeljosue en GitHub" />
 </div>
